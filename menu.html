@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Burger King Flame House</title>
+  <meta name="description" content="Explore burgers, chicken, sides, drinks, vegetarian picks, and meal upgrades with sticky filters and fast add-to-order actions.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="menu">
+  <div class="promo-bar">
+    <p>Bundle upgrade live now: make any burger a meal for just $3 more.</p>
+    <a href="order.html">Build your meal</a>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-shell">
+      <a class="brand" href="index.html" aria-label="Burger King home">
+        <span class="brand-mark">BK</span>
+        <span class="brand-copy"><strong>Burger King</strong><small>Flame House</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="menu.html">Menu</a>
+        <a href="deals.html">Deals</a>
+        <a href="rewards.html">Rewards</a>
+        <a href="locations.html">Locations</a>
+        <a href="about.html">About</a>
+      </nav>
+      <a class="button button-primary header-cta" href="order.html">Order now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div class="reveal">
+          <p class="eyebrow">Menu page</p>
+          <h1>Smart filters, bold photography, and instant upgrades</h1>
+          <p class="lead">This menu implements the plan's sticky category tabs, visible calories, strong pricing, and "make it a meal" cues on every card.</p>
+        </div>
+        <aside class="summary-card reveal">
+          <p class="summary-label">Mini cart</p>
+          <h2 data-cart-count>0 items</h2>
+          <p data-cart-total>$0.00 total</p>
+          <a class="button button-primary" href="order.html">Go to checkout</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-space">
+      <div class="container">
+        <div class="filter-row sticky-filter reveal" data-filter-group="menu">
+          <button class="filter-pill is-active" type="button" data-filter="all">All</button>
+          <button class="filter-pill" type="button" data-filter="burgers">Burgers</button>
+          <button class="filter-pill" type="button" data-filter="chicken">Chicken</button>
+          <button class="filter-pill" type="button" data-filter="sides">Sides</button>
+          <button class="filter-pill" type="button" data-filter="drinks">Drinks</button>
+          <button class="filter-pill" type="button" data-filter="veg">Veg</button>
+          <button class="filter-pill" type="button" data-filter="deals">Deals</button>
+        </div>
+
+        <div class="menu-layout">
+          <div class="menu-card-grid">
+            <article class="menu-card reveal" data-category="burgers">
+              <div class="food-art art-whopper"></div>
+              <div class="menu-card-body">
+                <div class="food-meta"><span>Burgers</span><span>890 cal</span></div>
+                <h3>Flame King Whopper</h3>
+                <p>Classic flame-grilled beef with tomatoes, onions, lettuce, pickles, mayo.</p>
+                <div class="menu-upgrade">Make it a meal +$3.00</div>
+                <div class="price-row"><strong>$10.49</strong><button class="button button-ghost add-trigger" data-item="Flame King Whopper" data-price="10.49">Add to order</button></div>
+              </div>
+            </article>
+            <article class="menu-card reveal" data-category="burgers">
+              <div class="food-art art-melt"></div>
+              <div class="menu-card-body">
+                <div class="food-meta"><span>Burgers</span><span>780 cal</span></div>
+                <h3>Whopper Melt Deluxe</h3>
+                <p>Double beef, caramelized onions, smoked cheddar, ember sauce on toast.</p>
+                <div class="menu-upgrade">Make it a meal +$3.00</div>
+                <div class="price-row"><strong>$11.99</strong><button class="button button-ghost add-trigger" data-item="Whopper Melt Deluxe" data-price="11.99">Add to order</button></div>
+              </div>
+            </article>
+            <article class="menu-card reveal" data-category="chicken">
+              <div class="food-art art-chicken"></div>
+              <div class="menu-card-body">
+                <div class="food-meta"><span>Chicken</span><span>620 cal</span></div>
+                <h3>Royal Crispy Club</h3>
+                <p>Crispy filet with bacon, lettuce, tomato jam, and swiss aioli.</p>
+                <div class="menu-upgrade">Add onion rings +$1.50</div>
+                <div class="price-row"><strong>$9.89</strong><button class="button button-ghost add-trigger" data-item="Royal Crispy Club" data-price="9.89">Add to order</button></div>
+              </div>
+            </article>
+            <article class="menu-card reveal" data-category="chicken">
+              <div class="food-art art-wings"></div>
+              <div class="menu-card-body">
+                <div class="food-meta"><span>Chicken</span><span>540 cal</span></div>
+                <h3>Firecracker Chicken Bites</h3>
+                <p>Crunchy bites tossed in a sweet-heat glaze with ranch drizzle.</p>
+                <div class="menu-upgrade">Pair with cola float +$2.50</div>
+                <div class="price-row"><strong>$7.49</strong><button class="button button-ghost add-trigger" data-item="Firecracker Chicken Bites" data-price="7.49">Add to order</button></div>
+              </div>
+            </article>
+            <article class="menu-card reveal" data-category="sides">
+              <div class="food-art art-fries"></div>
+              <div class="menu-card-body">
+                <div class="food-meta"><span>Sides</span><span>410 cal</span></div>
+                <h3>Loaded King Fries</h3>
+                <p>Golden fries topped with smoky cheese drizzle, onion, and chili crunch.</p>
+                <div class="menu-upgrade">Add cheesy bacon bits +$1.00</div>
+                <div class="price-row"><strong>$4.99</strong><button class="button button-ghost add-trigger" data-item="Loaded King Fries" data-price="4.99">Add to order</button></div>
+              </div>
+            </article>
+            <article class="menu-card reveal" data-category="sides">
+              <div class="food-art art-rings"></div>
+              <div class="menu-card-body">
+                <div class="food-meta"><span>Sides</span><span>360 cal</span></div>
+                <h3>Onion Ring Crown</h3>
+                <p>Sweet onions, crisp shell, and a smoky ranch dip on the side.</p>
+                <div class="menu-upgrade">Double dip trio +$1.25</div>
+                <div class="price-row"><strong>$3.89</strong><button class="button button-ghost add-trigger" data-item="Onion Ring Crown" data-price="3.89">Add to order</button></div>
+              </div>
+            </article>
+            <article class="menu-card reveal" data-category="drinks">
+              <div class="food-art art-cola"></div>
+              <div class="menu-card-body">
+                <div class="food-meta"><span>Drinks</span><span>190 cal</span></div>
+                <h3>Cherry Cola Float</h3>
+                <p>Ice-cold cola layered with cherry syrup and soft vanilla cream.</p>
+                <div class="menu-upgrade">Upgrade to large +$0.90</div>
+                <div class="price-row"><strong>$2.99</strong><button class="button button-ghost add-trigger" data-item="Cherry Cola Float" data-price="2.99">Add to order</button></div>
+              </div>
+            </article>
+            <article class="menu-card reveal" data-category="veg">
+              <div class="food-art art-veg"></div>
+              <div class="menu-card-body">
+                <div class="food-meta"><span>Veg</span><span>670 cal</span></div>
+                <h3>Plant Flame Stack</h3>
+                <p>Charred plant-based patty, grilled peppers, tomato relish, crisp lettuce.</p>
+                <div class="menu-upgrade">Make it vegan with dairy-free sauce</div>
+                <div class="price-row"><strong>$10.19</strong><button class="button button-ghost add-trigger" data-item="Plant Flame Stack" data-price="10.19">Add to order</button></div>
+              </div>
+            </article>
+            <article class="menu-card reveal" data-category="deals">
+              <div class="food-art art-bundle"></div>
+              <div class="menu-card-body">
+                <div class="food-meta"><span>Deals</span><span>Family pack</span></div>
+                <h3>King Feast Bundle</h3>
+                <p>Two burgers, two chicken sandwiches, fries, nuggets, and drinks.</p>
+                <div class="menu-upgrade">Best value this week</div>
+                <div class="price-row"><strong>$24.99</strong><button class="button button-ghost add-trigger" data-item="King Feast Bundle" data-price="24.99">Add to order</button></div>
+              </div>
+            </article>
+          </div>
+
+          <aside class="panel aside-panel reveal">
+            <span class="tag">Others also ordered</span>
+            <h3>Upsell suggestions</h3>
+            <div class="aside-list">
+              <div><strong>Cheesy Jalapeno Bites</strong><span>$3.29</span></div>
+              <div><strong>Salted Caramel Pie</strong><span>$2.49</span></div>
+              <div><strong>Frozen Fizz Lemonade</strong><span>$3.19</span></div>
+            </div>
+            <a class="button button-primary" href="deals.html">See bundles</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand" href="index.html"><span class="brand-mark">BK</span><span class="brand-copy"><strong>Burger King</strong><small>Flame House</small></span></a><p>Built from the plan's menu conversion brief with filtering, pricing, and upgrade hooks.</p></div>
+      <div><h3>Explore</h3><a href="menu.html">Menu</a><a href="deals.html">Deals</a><a href="order.html">Order</a><a href="rewards.html">Rewards</a></div>
+      <div><h3>Company</h3><a href="locations.html">Locations</a><a href="about.html">About</a><a href="index.html#">Nutrition</a><a href="index.html#">Careers</a></div>
+      <div><h3>Get the app</h3><p>Keep offers in your pocket and reorder with one tap.</p><div class="app-badges"><span>App Store</span><span>Google Play</span></div></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span data-year></span> Burger King Flame House concept site.</p>
+      <div class="footer-inline"><a href="index.html#">Privacy</a><a href="index.html#">Cookies</a><a href="index.html#">Accessibility</a></div>
+    </div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="Mobile">
+    <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="deals.html">Deals</a><a href="order.html">Order</a>
+  </nav>
+
+  <div class="cookie-bar" data-cookie-bar>
+    <p>We use cookies to personalize deals, improve ordering, and understand performance.</p>
+    <div class="cookie-actions"><button class="button button-ghost" type="button" data-cookie="manage">Manage</button><button class="button button-primary" type="button" data-cookie="accept">Accept all</button></div>
+  </div>
+
+  <div class="toast" aria-live="polite" data-toast></div>
+</body>
+</html>

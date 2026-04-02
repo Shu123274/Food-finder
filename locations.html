@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Locations | Burger King Flame House</title>
+  <meta name="description" content="Find Burger King-style restaurant locations with a map-first layout, open-now filters, drive-thru tags, and direct order actions.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="locations">
+  <div class="promo-bar">
+    <p>Filter locations by drive-thru, delivery, and open now to jump straight into ordering.</p>
+    <a href="order.html">Order from a store</a>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-shell">
+      <a class="brand" href="index.html" aria-label="Burger King home">
+        <span class="brand-mark">BK</span>
+        <span class="brand-copy"><strong>Burger King</strong><small>Flame House</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="menu.html">Menu</a>
+        <a href="deals.html">Deals</a>
+        <a href="rewards.html">Rewards</a>
+        <a href="locations.html">Locations</a>
+        <a href="about.html">About</a>
+      </nav>
+      <a class="button button-primary header-cta" href="order.html">Order now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div class="reveal">
+          <p class="eyebrow">Store finder</p>
+          <h1>Map-first discovery with practical filters and fast handoff</h1>
+          <p class="lead">The plan asked for an interactive-feeling map with open-now, delivery, and drive-thru filters, plus accessible list cards that connect directly to ordering.</p>
+        </div>
+        <div class="summary-card reveal">
+          <p class="summary-label">Quick stats</p>
+          <h2>12 stores nearby</h2>
+          <p>8 open now · 6 delivery ready · 9 drive-thru available</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space">
+      <div class="container">
+        <div class="filter-row reveal" data-filter-group="locations">
+          <button class="filter-pill is-active" type="button" data-loc-filter="all">All stores</button>
+          <button class="filter-pill" type="button" data-loc-filter="open">Open now</button>
+          <button class="filter-pill" type="button" data-loc-filter="drive-thru">Drive-thru</button>
+          <button class="filter-pill" type="button" data-loc-filter="delivery">Delivery</button>
+        </div>
+
+        <div class="locations-layout">
+          <div class="map-panel reveal">
+            <div class="map-surface">
+              <div class="map-path path-a"></div>
+              <div class="map-path path-b"></div>
+              <button class="map-pin map-pin-a" type="button">Downtown</button>
+              <button class="map-pin map-pin-b" type="button">Riverwalk</button>
+              <button class="map-pin map-pin-c" type="button">North Plaza</button>
+              <button class="map-pin map-pin-d" type="button">Campus</button>
+            </div>
+          </div>
+
+          <div class="location-list">
+            <article class="location-item reveal" data-tags="open drive-thru delivery">
+              <div><div class="location-title"><h3>Downtown Flame House</h3><span class="status-dot">Open</span></div><p>901 Flame Street · 24 hours · Drive-thru · Delivery · Dine-in</p></div>
+              <a class="button button-ghost" href="order.html">Order from here</a>
+            </article>
+            <article class="location-item reveal" data-tags="open drive-thru">
+              <div><div class="location-title"><h3>Riverwalk Burger King</h3><span class="status-dot">Open</span></div><p>88 Harbor Lane · 6 AM to 11 PM · Drive-thru · Pickup</p></div>
+              <a class="button button-ghost" href="order.html">Order from here</a>
+            </article>
+            <article class="location-item reveal" data-tags="delivery">
+              <div><div class="location-title"><h3>North Plaza Express</h3><span class="status-dot closed">Busy</span></div><p>412 North Plaza · 10 AM to 10 PM · Delivery only · No drive-thru</p></div>
+              <a class="button button-ghost" href="order.html">Order from here</a>
+            </article>
+            <article class="location-item reveal" data-tags="open delivery">
+              <div><div class="location-title"><h3>Campus Commons</h3><span class="status-dot">Open</span></div><p>17 College Row · 7 AM to midnight · Delivery · Dine-in</p></div>
+              <a class="button button-ghost" href="order.html">Order from here</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand" href="index.html"><span class="brand-mark">BK</span><span class="brand-copy"><strong>Burger King</strong><small>Flame House</small></span></a><p>Location discovery with map emphasis, accessibility-minded list cards, and clear ordering paths.</p></div>
+      <div><h3>Explore</h3><a href="menu.html">Menu</a><a href="deals.html">Deals</a><a href="order.html">Order</a><a href="rewards.html">Rewards</a></div>
+      <div><h3>Company</h3><a href="locations.html">Locations</a><a href="about.html">About</a><a href="index.html#">Nutrition</a><a href="index.html#">Careers</a></div>
+      <div><h3>Get the app</h3><p>Choose a store, save favorites, and check local offers on mobile.</p><div class="app-badges"><span>App Store</span><span>Google Play</span></div></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span data-year></span> Burger King Flame House concept site.</p>
+      <div class="footer-inline"><a href="index.html#">Privacy</a><a href="index.html#">Cookies</a><a href="index.html#">Accessibility</a></div>
+    </div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="Mobile">
+    <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="deals.html">Deals</a><a href="order.html">Order</a>
+  </nav>
+
+  <div class="cookie-bar" data-cookie-bar>
+    <p>We use cookies to personalize deals, improve ordering, and understand performance.</p>
+    <div class="cookie-actions"><button class="button button-ghost" type="button" data-cookie="manage">Manage</button><button class="button button-primary" type="button" data-cookie="accept">Accept all</button></div>
+  </div>
+
+  <div class="toast" aria-live="polite" data-toast></div>
+</body>
+</html>

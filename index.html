@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Burger King | Real Flame. Real Taste.</title>
+  <meta name="description" content="A bold Burger King-inspired ordering website with menu highlights, deals, rewards, store finder, and a fast checkout flow.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Restaurant","name":"Burger King Flame House","servesCuisine":["Burgers","Fast Food","Desserts"],"priceRange":"$$","telephone":"+1-800-555-0199","url":"index.html"}
+  </script>
+</head>
+<body data-page="home">
+  <div class="promo-bar">
+    <p>Free Whopper upgrade today on orders over $18. Flame-grilled. Fast-delivered.</p>
+    <a href="deals.html">See deals</a>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-shell">
+      <a class="brand" href="index.html" aria-label="Burger King home">
+        <span class="brand-mark">BK</span>
+        <span class="brand-copy"><strong>Burger King</strong><small>Flame House</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="menu.html">Menu</a>
+        <a href="deals.html">Deals</a>
+        <a href="rewards.html">Rewards</a>
+        <a href="locations.html">Locations</a>
+        <a href="about.html">About</a>
+      </nav>
+      <a class="button button-primary header-cta" href="order.html">Order now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Flame-grilled favorites in one tap</p>
+          <h1>Real flame. Real taste. Real fast.</h1>
+          <p class="lead">A full Burger King-inspired experience built for cravings, conversion, and mobile ordering. Hot deals, stacked burgers, and a checkout flow that keeps momentum.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="order.html">Start an order</a>
+            <a class="button button-secondary" href="menu.html">Explore the menu</a>
+          </div>
+          <div class="hero-trust">
+            <span>4.8/5 guest rating</span>
+            <span>Delivery in 22-32 min</span>
+            <span>1-tap reorder</span>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="flame-orb"></div>
+          <article class="hero-card hero-card-main">
+            <p class="card-label">Signature stack</p>
+            <h2>Whopper Melt Deluxe</h2>
+            <p>Double-seared beef, smoked cheddar, crispy onions, ember sauce.</p>
+            <div class="price-row"><strong>$11.99</strong><span>780 cal</span></div>
+          </article>
+          <article class="hero-card hero-card-floating">
+            <p class="card-label">Today's boost</p>
+            <h3>Free fries</h3>
+            <p>Applied automatically with any combo order.</p>
+          </article>
+          <div class="floating-badge">DoorDash + Uber Eats</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-band">
+      <div class="container stat-grid reveal">
+        <article><strong>7</strong><span>core pages</span></article>
+        <article><strong>3s</strong><span>target load time</span></article>
+        <article><strong>1 tap</strong><span>to start an order</span></article>
+        <article><strong>Mobile first</strong><span>for every screen</span></article>
+      </div>
+    </section>
+
+    <section class="section-space">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Homepage strategy</p>
+          <h2>Designed to convert hungry visitors fast</h2>
+          <p>The homepage pulls the strongest parts of the brief into one flow: urgent promo, sticky ordering, featured menu, deals, loyalty, and store discovery.</p>
+        </div>
+        <div class="feature-grid feature-grid-home">
+          <article class="panel reveal">
+            <span class="tag">Above the fold</span>
+            <h3>Hero built for instant craving</h3>
+            <p>Oversized product messaging, bold CTA placement, and a warm palette recreate the "see it, want it, order it" energy from the brief.</p>
+            <a class="text-link" href="order.html">Open checkout flow</a>
+          </article>
+          <article class="panel reveal">
+            <span class="tag">Conversion layer</span>
+            <h3>Sticky ordering everywhere</h3>
+            <p>Primary navigation stays pinned while the promo bar and mobile bottom nav keep ordering within thumb reach.</p>
+            <a class="text-link" href="menu.html">View menu filters</a>
+          </article>
+          <article class="panel reveal">
+            <span class="tag">Trust layer</span>
+            <h3>Delivery, rewards, and local proof</h3>
+            <p>Every path reinforces convenience through delivery badges, Crown rewards, ratings, and location-aware store cards.</p>
+            <a class="text-link" href="locations.html">Find nearby stores</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space tinted-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Featured menu</p>
+          <h2>Popular picks with instant add-to-order actions</h2>
+        </div>
+        <div class="menu-preview-grid">
+          <article class="food-card reveal">
+            <div class="food-art art-whopper"></div>
+            <div class="food-body">
+              <div class="food-meta"><span>Burgers</span><span>890 cal</span></div>
+              <h3>Flame King Whopper</h3>
+              <p>Fire-charred beef, tomatoes, onions, lettuce, pickles, house mayo.</p>
+              <div class="price-row"><strong>$10.49</strong><button class="button button-ghost add-trigger" data-item="Flame King Whopper" data-price="10.49">Add</button></div>
+            </div>
+          </article>
+          <article class="food-card reveal">
+            <div class="food-art art-chicken"></div>
+            <div class="food-body">
+              <div class="food-meta"><span>Chicken</span><span>620 cal</span></div>
+              <h3>Royal Crispy Club</h3>
+              <p>Crunchy filet, pepper bacon, tomato jam, lettuce, swiss aioli.</p>
+              <div class="price-row"><strong>$9.89</strong><button class="button button-ghost add-trigger" data-item="Royal Crispy Club" data-price="9.89">Add</button></div>
+            </div>
+          </article>
+          <article class="food-card reveal">
+            <div class="food-art art-fries"></div>
+            <div class="food-body">
+              <div class="food-meta"><span>Sides</span><span>410 cal</span></div>
+              <h3>Loaded King Fries</h3>
+              <p>Seasoned fries with smoky cheese drizzle, onions, and chili crunch.</p>
+              <div class="price-row"><strong>$4.99</strong><button class="button button-ghost add-trigger" data-item="Loaded King Fries" data-price="4.99">Add</button></div>
+            </div>
+          </article>
+        </div>
+        <div class="section-actions reveal"><a class="button button-secondary" href="menu.html">See full menu</a></div>
+      </div>
+    </section>
+
+    <section class="section-space">
+      <div class="container split-highlight">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Deals and offers</p>
+          <h2>Urgency-driven offers with live countdowns</h2>
+          <p>The plan called for "Save $X" badges and one-click redemption, so this section tees up promo cards with timing and tailored messaging.</p>
+        </div>
+        <div class="deal-stack">
+          <article class="deal-card reveal">
+            <span class="deal-save">Save $5</span>
+            <h3>Whopper Duo Night</h3>
+            <p>Two signature burgers, one large fries, and medium shakes.</p>
+            <div class="deal-bottom"><div class="countdown" data-expiry="2026-04-03T23:00:00">00:00:00</div><a href="deals.html">Claim offer</a></div>
+          </article>
+          <article class="deal-card reveal">
+            <span class="deal-save">Members only</span>
+            <h3>Free side for first-time signups</h3>
+            <p>Opt in to BK Rewards and unlock your first loaded side instantly.</p>
+            <div class="deal-bottom"><div class="countdown" data-expiry="2026-04-05T20:30:00">00:00:00</div><a href="rewards.html">Join rewards</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Order flow</p>
+          <h2>Guest checkout, digital wallets, and real-time reassurance</h2>
+        </div>
+        <div class="order-flow-card reveal">
+          <div class="flow-steps">
+            <span>Choose delivery</span><span>Enter location</span><span>Build order</span><span>Upsell</span><span>Pay</span><span>Track</span>
+          </div>
+          <div class="flow-grid">
+            <article><h3>Progress without friction</h3><p>Apple Pay, Google Pay, guest checkout, and a short three-step summary reduce drop-off at the most sensitive moment.</p></article>
+            <article><h3>Visible trust signals</h3><p>Secure payment messaging, restaurant status, and estimated delivery time appear before payment is requested.</p></article>
+          </div>
+          <a class="button button-primary" href="order.html">Try the checkout journey</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space tinted-section">
+      <div class="container rewards-band">
+        <div class="rewards-copy reveal">
+          <p class="eyebrow">BK Rewards</p>
+          <h2>Gamified loyalty built around crowns and milestones</h2>
+          <p>Earn 10 crowns per $1 spent, unlock freebies faster, and keep guests engaged with personalized offers and progress visuals.</p>
+          <a class="button button-primary" href="rewards.html">See rewards page</a>
+        </div>
+        <div class="summary-card reveal">
+          <p class="summary-label">Member progress</p>
+          <h2>420 crowns</h2>
+          <div class="progress-rail"><span style="width: 84%;"></span></div>
+          <p>80 crowns to a free Whopper.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space">
+      <div class="container two-column-showcase">
+        <article class="panel reveal">
+          <p class="eyebrow">Find a restaurant</p>
+          <h2>Map-first store discovery with useful filters</h2>
+          <p>Drive-thru, delivery, and "open now" filters help users pick a location quickly and move straight into ordering from that store.</p>
+          <a class="button button-secondary" href="locations.html">Open locations page</a>
+        </article>
+        <div class="mini-map reveal">
+          <div class="pin pin-a">Downtown</div>
+          <div class="pin pin-b">Riverwalk</div>
+          <div class="pin pin-c">Campus</div>
+          <div class="map-glow"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space">
+      <div class="container about-band reveal">
+        <div>
+          <p class="eyebrow">Brand story</p>
+          <h2>Flame-grilled heritage, modern design system</h2>
+          <p>The about page continues the narrative with a visual timeline, quality messaging, and sustainability commitments.</p>
+        </div>
+        <a class="button button-primary" href="about.html">Read the story</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><span class="brand-mark">BK</span><span class="brand-copy"><strong>Burger King</strong><small>Flame House</small></span></a>
+        <p>Hot food, fast journeys, and a conversion-first design inspired by the site brief.</p>
+      </div>
+      <div><h3>Explore</h3><a href="menu.html">Menu</a><a href="deals.html">Deals</a><a href="order.html">Order</a><a href="rewards.html">Rewards</a></div>
+      <div><h3>Company</h3><a href="locations.html">Locations</a><a href="about.html">About</a><a href="index.html#">Nutrition</a><a href="index.html#">Careers</a></div>
+      <div><h3>Get the app</h3><p>Scan, save offers, and reorder in seconds.</p><div class="app-badges"><span>App Store</span><span>Google Play</span></div></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span data-year></span> Burger King Flame House concept site.</p>
+      <div class="footer-inline"><a href="index.html#">Privacy</a><a href="index.html#">Cookies</a><a href="index.html#">Accessibility</a></div>
+    </div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="Mobile">
+    <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="deals.html">Deals</a><a href="order.html">Order</a>
+  </nav>
+
+  <div class="cookie-bar" data-cookie-bar>
+    <p>We use cookies to personalize deals, improve ordering, and understand performance.</p>
+    <div class="cookie-actions"><button class="button button-ghost" type="button" data-cookie="manage">Manage</button><button class="button button-primary" type="button" data-cookie="accept">Accept all</button></div>
+  </div>
+
+  <div class="toast" aria-live="polite" data-toast></div>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Flow | Burger King Flame House</title>
+  <meta name="description" content="Experience a Burger King-style order flow with delivery or pickup selection, order builder, upsells, and secure checkout messaging.">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="order">
+  <div class="promo-bar">
+    <p>Guest checkout is live. Apple Pay and Google Pay appear at the final step.</p>
+    <a href="menu.html">Add favorites</a>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-shell">
+      <a class="brand" href="index.html" aria-label="Burger King home">
+        <span class="brand-mark">BK</span>
+        <span class="brand-copy"><strong>Burger King</strong><small>Flame House</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="menu.html">Menu</a>
+        <a href="deals.html">Deals</a>
+        <a href="rewards.html">Rewards</a>
+        <a href="locations.html">Locations</a>
+        <a href="about.html">About</a>
+      </nav>
+      <a class="button button-primary header-cta" href="order.html">Order now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div class="reveal">
+          <p class="eyebrow">Checkout flow</p>
+          <h1>Low-friction ordering from location to tracking</h1>
+          <p class="lead">This page turns the plan into a working mock flow with service mode selection, progress guidance, guest checkout, trust signals, and upsell moments.</p>
+        </div>
+        <div class="summary-card reveal">
+          <p class="summary-label">Live order summary</p>
+          <h2 data-order-items>2 items</h2>
+          <p data-order-total>$18.48 estimated total</p>
+          <div class="trust-stack"><span>Secure payment</span><span>Delivery in 24 min</span><span>Store open now</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space">
+      <div class="container">
+        <div class="reveal">
+          <div class="progress-label">Step 1 of 3</div>
+          <div class="progress-rail"><span style="width: 36%;"></span></div>
+          <div class="flow-steps"><span>Service</span><span>Build order</span><span>Payment</span></div>
+        </div>
+
+        <div class="order-layout">
+          <section class="panel reveal">
+            <span class="tag">Choose delivery mode</span>
+            <h2>How should we get it to you?</h2>
+            <div class="toggle-row" data-toggle-group="service">
+              <button class="toggle-pill is-active" type="button" data-value="Delivery">Delivery</button>
+              <button class="toggle-pill" type="button" data-value="Pickup">Pickup</button>
+              <button class="toggle-pill" type="button" data-value="Dine-in">Dine-in</button>
+            </div>
+            <div class="location-card">
+              <div><strong>901 Flame Street, Downtown</strong><p>Open now · Drive-thru available · Tracking enabled</p></div>
+              <button class="button button-ghost" type="button">Change store</button>
+            </div>
+          </section>
+
+          <aside class="panel aside-panel reveal">
+            <span class="tag">Trust signals</span>
+            <h3>Checkout reassurance</h3>
+            <div class="aside-list">
+              <div><strong>Guest checkout</strong><span>Always available</span></div>
+              <div><strong>Wallet pay</strong><span>Apple Pay + Google Pay</span></div>
+              <div><strong>ETA shown early</strong><span>24 minutes right now</span></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space tinted-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Build the order</p>
+          <h2>Tap to add and watch the summary update</h2>
+        </div>
+        <div class="builder-grid">
+          <article class="builder-option reveal">
+            <span class="tag">Main</span>
+            <h3>Whopper Melt Deluxe</h3>
+            <p>Double beef, smoked cheddar, crispy onions, ember sauce.</p>
+            <div class="price-row"><strong>$11.99</strong><button class="button button-ghost order-trigger" type="button" data-item="Whopper Melt Deluxe" data-price="11.99">Select</button></div>
+          </article>
+          <article class="builder-option reveal">
+            <span class="tag">Side</span>
+            <h3>Loaded King Fries</h3>
+            <p>Golden fries with smoky cheese drizzle and chili crunch.</p>
+            <div class="price-row"><strong>$4.99</strong><button class="button button-ghost order-trigger" type="button" data-item="Loaded King Fries" data-price="4.99">Select</button></div>
+          </article>
+          <article class="builder-option reveal">
+            <span class="tag">Drink</span>
+            <h3>Cherry Cola Float</h3>
+            <p>Cherry cola with vanilla cream for a bright finish.</p>
+            <div class="price-row"><strong>$2.99</strong><button class="button button-ghost order-trigger" type="button" data-item="Cherry Cola Float" data-price="2.99">Select</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space">
+      <div class="container order-layout">
+        <section class="panel reveal">
+          <span class="tag">Upsell screen</span>
+          <h2>Suggested add-ons before payment</h2>
+          <div class="upsell-grid">
+            <div class="upsell-card"><strong>Double crowns</strong><p>Switch to pickup before 7 PM and earn bonus crowns.</p><button class="button button-ghost order-trigger" type="button" data-item="Double Crown Pickup Bonus" data-price="0.00">Apply</button></div>
+            <div class="upsell-card"><strong>Salted Caramel Pie</strong><p>Light dessert add-on for a sweet finish.</p><button class="button button-ghost order-trigger" type="button" data-item="Salted Caramel Pie" data-price="2.49">Add</button></div>
+            <div class="upsell-card"><strong>Onion Ring Crown</strong><p>Add a crunchy side to round out the meal.</p><button class="button button-ghost order-trigger" type="button" data-item="Onion Ring Crown" data-price="3.89">Add</button></div>
+          </div>
+        </section>
+
+        <aside class="checkout-card reveal">
+          <p class="summary-label">Secure payment</p>
+          <h3>Ready to pay</h3>
+          <div class="checkout-line"><span>Guest checkout</span><strong>Enabled</strong></div>
+          <div class="checkout-line"><span>Wallets</span><strong>Apple Pay + Google Pay</strong></div>
+          <div class="checkout-line"><span>Restaurant status</span><strong>Open and calm</strong></div>
+          <div class="checkout-line"><span>Estimated arrival</span><strong>24 minutes</strong></div>
+          <a class="button button-primary" href="deals.html">Review offers before paying</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand" href="index.html"><span class="brand-mark">BK</span><span class="brand-copy"><strong>Burger King</strong><small>Flame House</small></span></a><p>Order flow shaped around the brief's friction removers, trust signals, and clear progress cues.</p></div>
+      <div><h3>Explore</h3><a href="menu.html">Menu</a><a href="deals.html">Deals</a><a href="order.html">Order</a><a href="rewards.html">Rewards</a></div>
+      <div><h3>Company</h3><a href="locations.html">Locations</a><a href="about.html">About</a><a href="index.html#">Nutrition</a><a href="index.html#">Careers</a></div>
+      <div><h3>Get the app</h3><p>Order, save favorites, and track delivery from your phone.</p><div class="app-badges"><span>App Store</span><span>Google Play</span></div></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span data-year></span> Burger King Flame House concept site.</p>
+      <div class="footer-inline"><a href="index.html#">Privacy</a><a href="index.html#">Cookies</a><a href="index.html#">Accessibility</a></div>
+    </div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="Mobile">
+    <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="deals.html">Deals</a><a href="order.html">Order</a>
+  </nav>
+
+  <div class="cookie-bar" data-cookie-bar>
+    <p>We use cookies to personalize deals, improve ordering, and understand performance.</p>
+    <div class="cookie-actions"><button class="button button-ghost" type="button" data-cookie="manage">Manage</button><button class="button button-primary" type="button" data-cookie="accept">Accept all</button></div>
+  </div>
+
+  <div class="toast" aria-live="polite" data-toast></div>
+</body>
+</html>
